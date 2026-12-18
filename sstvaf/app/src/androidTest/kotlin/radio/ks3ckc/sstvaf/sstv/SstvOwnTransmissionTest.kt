@@ -37,6 +37,7 @@ class SstvOwnTransmissionTest {
 
     @Before
     fun clearHolder() {
+        AppReceiverIsolation.stopAppReceiver()
         LastDecodedImage.frame = null
         logs.clear()
         transmitting = false
