@@ -33,9 +33,15 @@
          (and answers when they ask). Android 11+ hides other packages, and drops
          broadcasts addressed to them, unless they are declared here. -->
     <queries>
+        <!-- Rig handoff: the sibling radio apps this app asks to release the rig (and
+             answers when they ask). Android 11+ hides other packages, and drops
+             broadcasts addressed to them, unless they are declared here. -->
         <package android:name="radio.ks3ckc.ft8af" />
         <package android:name="radio.ks3ckc.rttyaf" />
         <package android:name="radio.ks3ckc.jttyaf" />
+        <package android:name="radio.ks3ckc.cwaf" />
+        <package android:name="radio.ks3ckc.potaaf" />
+        <package android:name="com.roadsontheair.rota" />
     </queries>
 
     <application
